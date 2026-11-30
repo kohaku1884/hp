@@ -2,6 +2,7 @@
 
 ```
 docs/
+├── meeting-notes.md                           ← ヒアリング議事録（統合版）
 ├── requirements/requirements-definition.md   ← 01 要件定義書（クライアント向け）
 └── design/
     ├── 02_サイトマップ.md                     （クライアント向け）
