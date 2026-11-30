@@ -160,6 +160,7 @@
 | 1/12（火） | 完了のご報告（予備期間は1/15まで） |
 
 ## 関連資料
+- クライアントブリーフ：`docs/client-brief.md`
 - 要件定義書：`docs/requirements/requirements-definition.md`（PDF：`要件定義書_v1.0.pdf`）
 - 設計書：`docs/design/`（サイトマップ、ワイヤーフレーム、WordPress構成設計書、スケジュール、検収条件）
 - 個別の議事録：`docs/minutes/01〜11`
