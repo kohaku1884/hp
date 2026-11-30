@@ -29,3 +29,11 @@ design/
 ## 作り方
 - サイトマップ・ワイヤーフレーム・WordPress構成設計書は、AIで下書きを作り、自分で内容を確認・調整した
 - PDFは `scripts/html-to-pdf.js` で作る（`design/pdf/*.html` → PDF）
+
+## 作成済みの成果物（2026-11-30）
+| 成果物 | ファイル |
+|---|---|
+| サイトマップ・ワイヤーフレーム（PDF・6ページ） | `design/サイトマップ・ワイヤーフレーム_v1.0.pdf` |
+| デザイン案（PDF・8ページ） | `design/デザイン案_v1.0.pdf` |
+| デザインカンプ（HTML・PNG） | `design/mockups/` |
+| 12/4に送る文面 | `docs/drafts/2026-12-04-cw-sitemap-wireframe.md` |
